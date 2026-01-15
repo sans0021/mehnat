@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Railwire </title>
+<style>
+body{
+margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#000;color:#eaeaea;
+}
+header{position:sticky;top:0;z-index:999;background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);}
+nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;}
+.logo{display:flex;align-items:center;gap:10px;color:#ffd700;font-weight:600;font-size:18px;}
+.logo img{height:40px;}
+.menu{list-style:none;display:flex;gap:30px;margin:0;padding:0;}
+.menu a{color:#eaeaea;text-decoration:none;position:relative;font-size:15px;}
+.menu a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:linear-gradient(90deg,#1e90ff,#00bfff,#ffd700);box-shadow:0 0 10px rgba(30,144,255,.8);transition:.3s;}
+.menu a:hover{color:#ffd700;}
+.menu a:hover::after{width:100%;}
+.hamburger{display:none;font-size:26px;color:#ffd700;cursor:pointer;}
+.hero{text-align:center;padding:70px 20px;opacity:0;transform:translateY(40px);animation:heroEnter 1.2s ease forwards;}
+.hero h1{font-size:46px;color:#fff;}
+.hero p{color:#bdbdbd;font-size:20px;}
+.typing{margin-top:20px;font-size:22px;background:linear-gradient(90deg,#1e90ff,#00bfff,#ffd700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;min-height:28px;}
+.section{max-width:1200px;margin:auto;padding:60px 20px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+.card{background:linear-gradient(180deg,#141414,#0b0b0b);border-radius:16px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.6);text-align:center;}
+.card h3{color:#ffd700;margin-bottom:10px;}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;}
+.plan{border:1px solid #333;border-radius:18px;padding:35px;text-align:center;transition:transform .3s,box-shadow .3s,border .3s;}
+.plan.featured{border-color:#00bfff;box-shadow:0 0 35px rgba(0,191,255,.45);}
+.plan h3{color:#ffd700;}
+.plan .price{font-size:32px;margin:15px 0;}
+.plan button{background:linear-gradient(135deg,#1e90ff,#00bfff,#ffd700);border:none;padding:14px 30px;border-radius:30px;font-weight:600;cursor:pointer;transition:transform .3s,box-shadow .3s;}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;padding:14px 18px;border-radius:50%;font-size:24px;text-decoration:none;box-shadow:0 0 20px rgba(37,211,102,.7);}
+footer{text-align:center;padding:25px;color:#888;background:#050505;}
+@media(max-width:768px){
+.menu{display:none;flex-direction:column;gap:20px;background:#050505;width:100%;padding:20px 0;}
+.menu.show{display:flex;}
+.hamburger{display:block;}
+.hero h1{font-size:34px;}
+.hero p{font-size:17px;}
+}
+.plan:hover{transform:translateY(-12px);border-color:#1e90ff;box-shadow:0 0 45px rgba(30,144,255,.6);} 
+.plan:hover button{transform:scale(1.08);box-shadow:0 0 25px rgba(255,215,0,.7);} 
+@keyframes heroEnter{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+.card{opacity:0;transform:translateY(30px);}
+.plan{opacity:0;transform:translateY(30px);}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo"><img src="railtel--600.png">Railwire | Tarun Pandey</div>
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+<ul class="menu" id="menu">
+<li><a href="#home">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="#plans">Plans</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<section class="hero" id="home">
+<h1>Fast Railwire Fiber Internet</h1>
+<p>Ultra-fast • Secure • Reliable • Worth It</p>
+<div class="typing" id="typing"></div>
+</section>
+<section class="section" id="services">
+<div class="cards">
+<div class="card"><h3>High Speed</h3><p>Lightning fast fiber connectivity</p></div>
+<div class="card"><h3>99.9% Uptime</h3><p>Stable & reliable network</p></div>
+<div class="card"><h3>24x7 Support</h3><p>Always available team</p></div>
+</div>
+</section>
+<section class="section" id="plans">
+<h2 style="text-align:center;color:#ffd700">Our Plans</h2>
+<div class="plans">
+<div class="plan"><h3>Basic</h3><div class="price">₹499</div><p>50 Mbps</p><button>Get Started</button></div>
+<div class="plan featured"><h3>Premium</h3><div class="price">₹799</div><p>150 Mbps</p><button>Best Choice</button></div>
+<div class="plan"><h3>Ultra</h3><div class="price">₹999</div><p>300 Mbps</p><button>Go Ultra</button></div>
+</div>
+</section>
+<footer>© 2025 |  Railwire ISP Tarun Pandey</footer>
+<a class="whatsapp" href="https://wa.me/919531933149">📲</a>
+<script>
+const locations=['Wazirganj','Vastu Vihar ph-3 ','Khizarsarai','Belaganj','Jethian'];
+let i=0,j=0,del=false;
+const t=document.getElementById('typing');
+function type(){const c=locations[i];if(!del){t.textContent='Our Services Available in '+c.slice(0,++j);if(j===c.length)setTimeout(()=>del=true,1200);}else{t.textContent='Our Services Available in '+c.slice(0,--j);if(j===0){del=false;i=(i+1)%locations.length;}}setTimeout(type,del?60:100);}type();
+function toggleMenu(){document.getElementById('menu').classList.toggle('show');}
+
+// Scroll reveal animation
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='translateY(0)';e.target.style.transition='0.8s ease';}})});
+document.querySelectorAll('.card,.plan').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

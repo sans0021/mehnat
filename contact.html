@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Railwire</title>
+<style>
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#000;color:#eaeaea;}
+header{background:#050505;}
+nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:flex-start;gap:12px;color:#ffd700;font-size:18px;font-weight:600;} .logo{display:flex;align-items:center;} .logo img{height:42px;} .logo img{height:42px;}
+.section{max-width:600px;margin:70px auto;padding:35px 25px;background:#111;border-radius:16px;box-shadow:0 0 25px rgba(0,0,0,.7);}
+.section h1{text-align:center;color:#ffd700;margin-bottom:10px;}
+.section p{text-align:center;color:#aaa;margin-bottom:25px;font-size:14px;}
+form{display:grid;gap:16px;}
+label{font-size:14px;color:#ccc;}
+input,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #333;background:#000;color:#fff;font-size:14px;box-sizing:border-box;}
+input:focus,textarea:focus{outline:none;border-color:#1e90ff;}
+textarea{resize:none;height:120px;}
+button{padding:14px;border:none;border-radius:25px;background:linear-gradient(135deg,#1e90ff,#00bfff,#ffd700);color:#fff;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 0 15px rgba(30,144,255,.6);transition:box-shadow .3s,transform .3s;}button:hover{box-shadow:0 0 30px rgba(255,215,0,.9),0 0 60px rgba(30,144,255,.6);transform:translateY(-2px);}
+footer{text-align:center;padding:20px;color:#777;font-size:13px;}
+</style>
+</head>
+<body>
+<header>
+<nav>
+  <div class="logo">
+    <img src="railtel--600.png" alt="Railwire">
+  </div>
+  <div>Railwire | Tarun pandey | Contact</div>
+</nav>
+</header>
+<section class="section">
+<h1>Contact Us</h1>
+<p>Have a question or need help? Send us a message.</p>
+
+<form action="https://formsubmit.co/YOUREMAIL@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="New Contact Message">
+<input type="hidden" name="_captcha" value="false">
+
+<label>Your Name</label>
+<input type="text" name="Name" required>
+
+<label>Mobile Number</label>
+<input type="text" name="Mobile" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+
+<label>Email (optional)</label>
+<input type="email" name="Email">
+
+<label>Message</label>
+<textarea name="Message" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</section>
+<footer>© 2025 Railwire Internet Services</footer>
+</body>
+</html>

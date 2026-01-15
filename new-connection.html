@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Connection | Railwire </title>
+<style>
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#000;color:#eaeaea;}
+header{background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);}
+nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;}
+.logo{display:flex;align-items:center;gap:10px;color:#ffd700;font-weight:600;font-size:18px;}
+.logo img{height:40px;}
+.section{max-width:700px;margin:60px auto;padding:40px 25px;background:linear-gradient(180deg,#141414,#0b0b0b);border-radius:20px;box-shadow:0 0 40px rgba(30,144,255,.25);}
+.section h1{text-align:center;color:#ffd700;margin-bottom:10px;}
+.section p{text-align:center;color:#bdbdbd;margin-bottom:30px;}
+form{display:grid;gap:18px;}
+label{font-size:14px;color:#bdbdbd;}
+input,select{width:100%;padding:14px;border-radius:10px;border:1px solid #333;background:#050505;color:#fff;font-size:15px;}
+input:focus,select:focus{outline:none;border-color:#1e90ff;box-shadow:0 0 10px rgba(30,144,255,.4);}
+button{margin-top:10px;padding:16px;border:none;border-radius:30px;background:linear-gradient(135deg,#1e90ff,#00bfff,#ffd700);font-size:16px;font-weight:600;cursor:pointer;}
+footer{text-align:center;padding:25px;color:#888;background:#050505;}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="logo"><img src="railtel--600.png">Railwire | Tarun Pandey </div>
+</nav>
+</header>
+<section class="section">
+<h1>New Internet Connection</h1>
+<p>Apply for a new fiber connection</p>
+
+<!-- FORM SUBMIT -->
+<form action="https://script.google.com/macros/s/AKfycbwaFcLFY1i6MTU0Za3q5X922V9o_gOLcK-Z47xAIoxxdyZ8X8UDpiCASf7wfSEQK3q9jA/exec" method="POST">
+
+<input type="hidden" name="_subject" value="New Internet Connection Request">
+<input type="hidden" name="_captcha" value="false">
+
+<label>Full Name</label>
+<input type="text" name="Name" required>
+
+<label>Area</label>
+<select name="Area" required>
+<option value="">Select Area</option>
+<option>Wazirganj</option>
+<option>Vastu Vihar</option>
+<option>Khizarsarai</option>
+<option>Belaganj</option>
+<option>Jethian</option>
+</select>
+
+<label>Aadhar Number</label>
+<input type="text" name="Aadhar" maxlength="12" pattern="[0-9]{12}" required>
+
+<label>Mobile Number (Aadhar linked)</label>
+<input type="tel" name="Mobile" pattern="[0-9]{10}" required>
+
+<label>Contact Number</label>
+<input type="tel" name="Contact Number" pattern="[0-9]{10}" placeholder="Contact Number" required>
+
+
+<label>Select Plan</label>
+<select name="Plan" required>
+<option value="">Choose Plan</option>
+<option>Plan 1</option>
+<option>Plan 2</option>
+<option>Plan 3</option>
+<option>Plan 4</option>
+<option>Plan 5</option>
+<option>Plan 6</option>
+<option>Plan 7</option>
+<option>Plan 8</option>
+<option>Plan 9</option>
+<option>Plan 10</option>
+</select>
+
+<label>Preferred Installation Date</label>
+<input type="date" name="Installation Date" required>
+
+<button type="submit">Submit Request</button>
+</form>
+</section>
+<footer>© 2025 |  Railwire ISP Tarun Pandey</footer>
+</body>
+</html>

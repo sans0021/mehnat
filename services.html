@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | Railwire </title>
+<style>
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#000;color:#eaeaea;}
+header{position:sticky;top:0;z-index:999;background:rgba(0,0,0,0.85);backdrop-filter:blur(10px);}
+nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;}
+.logo{display:flex;align-items:center;gap:10px;color:#ffd700;font-weight:600;font-size:18px;}
+.logo img{height:40px;}
+.menu{list-style:none;display:flex;gap:30px;margin:0;padding:0;}
+.menu a{color:#eaeaea;text-decoration:none;position:relative;font-size:15px;}
+.menu a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:linear-gradient(90deg,#1e90ff,#00bfff,#ffd700);transition:.3s;}
+.menu a:hover{color:#ffd700;}
+.menu a:hover::after{width:100%;}
+.hero{text-align:center;padding:70px 20px;animation:fadeUp 1.2s ease forwards;}
+.hero h1{font-size:42px;color:#fff;}
+.hero p{color:#bdbdbd;font-size:18px;}
+.section{max-width:1200px;margin:auto;padding:60px 20px;}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;}
+.service-card{background:linear-gradient(180deg,#141414,#0b0b0b);border-radius:18px;padding:40px;text-align:center;box-shadow:0 15px 35px rgba(0,0,0,.6);opacity:0;transform:translateY(30px);transition:.4s;}
+.service-card h3{color:#ffd700;margin-bottom:12px;font-size:22px;}
+.service-card p{color:#cfcfcf;font-size:15px;}
+.service-card button{margin-top:20px;background:linear-gradient(135deg,#1e90ff,#00bfff,#ffd700);border:none;padding:14px 28px;border-radius:30px;font-weight:600;cursor:pointer;transition:.3s;}
+.service-card:hover{transform:translateY(-12px);box-shadow:0 0 45px rgba(30,144,255,.6);}
+.service-card:hover button{transform:scale(1.08);}
+footer{text-align:center;padding:25px;color:#888;background:#050505;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+/* MOBILE FIX */
+@media (max-width: 768px) {
+
+  nav{
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .menu{
+    gap:18px;
+  }
+
+  .hero h1{
+    font-size:30px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .service-card{
+    padding:28px 22px;
+  }
+
+  .service-card button{
+    width:100%;
+  }
+}
+
+</style>
+<<header>
+<nav>
+  <div class="logo">
+    <img src="railtel--600.png" alt="Railwire">
+    Railwire | Tarun Pandey
+  </div>
+
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <ul class="menu" id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="index.html#plans">Plans</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Our Services</h1>
+<p>Complete Internet Solutions for Home & Business</p>
+</section>
+<section class="section">
+<div class="services">
+<div class="service-card" ><h3>New Connection</h3><p>Get a brand new high-speed fiber internet connection with quick installation.<a href="new-connection.html"></p><button>Apply Now</button></div></a>
+<div class="service-card"><h3>Repair & Support</h3><p>Facing issues? Our expert technicians provide fast repair & troubleshooting.</p><button>Request Repair</button></div>
+<div class="service-card"><h3>Buy Accessories</h3><p>Routers, LAN cables, WiFi extenders & other genuine accessories.</p><button>Shop Now</button></div>
+</div>
+</section>
+<footer>© 2025 | Railwire ISP Tarun Pandey</footer>
+<script>
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='translateY(0)';}})});
+document.querySelectorAll('.service-card').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
